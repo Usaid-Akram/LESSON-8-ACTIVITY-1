@@ -1,0 +1,56 @@
+body {
+    text-align: center;
+    background-color: navy;
+    background-image: linear-gradient(
+        to right,
+        darkblue,
+        navy
+    );
+    background-repeat: no-repeat;
+    background-position: top-centre;
+}
+.color-box {
+    background-color: lightblue;
+
+    width: 300px;
+    height: 150px;
+
+    margin: 30px auto;
+}
+.gradient-box {
+    width: 300px;
+    height: 150px;
+
+    margin: 30px auto;
+
+    background-image: linear-gradient(
+        to right,
+        purple,
+        coral
+    );
+
+    background-repeat: no-repeat;
+
+    background-position: top center;
+}
+.animation-box {
+    width: 200px;
+    height: 200px;
+
+    margin: 30px auto;
+
+    background-color: yellow;
+
+    animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle {
+
+    from {
+        background-color: yellow;
+    }
+
+    to {
+        background-color: white;
+    }
+
+}
